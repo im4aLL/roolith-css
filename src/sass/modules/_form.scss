@@ -371,19 +371,11 @@
     .form-select {
         @extend %roolith-form-input;
 
-        background-image: inline-svg(
-            '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke-width="1.5" color="#222733" viewBox="0 0 24 24"><path stroke="#222733" stroke-linecap="round" stroke-linejoin="round" d="m17 8-5-5-5 5M17 16l-5 5-5-5"/></svg>'
-        );
+        background-image: var(--_r-form-select-arrow);
         background-position: calc(100% - rem(10)) center;
         background-repeat: no-repeat;
         appearance: none;
         padding: rem(9) rem(32) rem(9) rem(12);
-
-        .theme-dark & {
-            background-image: inline-svg(
-                '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke-width="1.5" color="#a3a3a3" viewBox="0 0 24 24"><path stroke="#a3a3a3" stroke-linecap="round" stroke-linejoin="round" d="m17 8-5-5-5 5M17 16l-5 5-5-5"/></svg>'
-            );
-        }
 
         .form-field.small & {
             background-position: calc(100% - rem(6)) center;
@@ -398,7 +390,7 @@
             background-image: none;
         }
 
-        .theme-dark &:not([multiple]) option {
+        &:not([multiple]) option {
             background-color: var(--r-form-input-background-color);
             color: var(--r-form-input-color);
         }

@@ -146,6 +146,15 @@ $neutral-steps-dark: (
     --_r-comment-highlight: color-mix(in srgb, var(--r-color-primary) 20%, var(--r-surface-page));
     --_r-radio-selected: color-mix(in srgb, var(--r-color-primary) 3%, var(--r-surface));
     --_r-loader-head: color-mix(in srgb, var(--r-surface-page), black 70%);
+    --_r-form-select-arrow: #{f.inline-svg(
+            '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke-width="1.5" color="#222733" viewBox="0 0 24 24"><path stroke="#222733" stroke-linecap="round" stroke-linejoin="round" d="m17 8-5-5-5 5M17 16l-5 5-5-5"/></svg>'
+        )};
+    --_r-form-datepicker-icon: #{f.inline-svg(
+            '<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke-width="1.5" color="#222733" viewBox="0 0 24 24"><path stroke="#222733" stroke-linecap="round" stroke-linejoin="round" d="M15 4V2m0 2v2m0-2h-4.5M3 10v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-9H3ZM3 10V6a2 2 0 0 1 2-2h2M7 2v4M21 10V6a2 2 0 0 0-2-2h-.5"/></svg>'
+        )};
+    --_r-form-timepicker-icon: #{f.inline-svg(
+            '<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke-width="1.5" color="#222733" width="18" height="18" viewBox="0 0 24 24"><path stroke="#222733" stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h6"/><path stroke="#222733" stroke-linecap="round" stroke-linejoin="round" d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10Z"/></svg>'
+        )};
 }
 
 @mixin private-dark-tokens() {
@@ -154,6 +163,15 @@ $neutral-steps-dark: (
     --_r-comment-highlight: var(--r-color-neutral-300);
     --_r-radio-selected: var(--r-color-neutral-150);
     --_r-loader-head: color-mix(in srgb, var(--r-color-neutral), white 56%);
+    --_r-form-select-arrow: #{f.inline-svg(
+            '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke-width="1.5" color="#a3a3a3" viewBox="0 0 24 24"><path stroke="#a3a3a3" stroke-linecap="round" stroke-linejoin="round" d="m17 8-5-5-5 5M17 16l-5 5-5-5"/></svg>'
+        )};
+    --_r-form-datepicker-icon: #{f.inline-svg(
+            '<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke-width="1.5" color="#a3a3a3" width="18" height="18" viewBox="0 0 24 24"><path stroke="#a3a3a3" stroke-linecap="round" stroke-linejoin="round" d="M15 4V2m0 2v2m0-2h-4.5M3 10v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-9H3ZM3 10V6a2 2 0 0 1 2-2h2M7 2v4M21 10V6a2 2 0 0 0-2-2h-.5"/></svg>'
+        )};
+    --_r-form-timepicker-icon: #{f.inline-svg(
+            '<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke-width="1.5" color="#a3a3a3" width="18" height="18" viewBox="0 0 24 24"><path stroke="#a3a3a3" stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h6"/><path stroke="#a3a3a3" stroke-linecap="round" stroke-linejoin="round" d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10Z"/></svg>'
+        )};
 }
 
 @mixin accent-roles() {
